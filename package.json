@@ -2,7 +2,5 @@
   "name": "safebox-final",
   "version": "1.0.0",
   "type": "module",
-  "engines": {
-    "node": "22.x"
-  }
+  "engines": { "node": "22.x" }
 }

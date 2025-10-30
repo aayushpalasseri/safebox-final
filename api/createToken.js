@@ -11,7 +11,7 @@ export default async function handler(req, res) {
   globalThis.securebox[token] = { status: 'pending', createdAt: Date.now() };
 
   const host = req.headers.host;
-  const approveUrl = `https://${host}/api/approve?token=${token}`;
+  const approveUrl = `https://${host}/api/approve/${token}`;
 
   return res.status(200).json({ token, link: approveUrl, expiresInSec: 10 * 60 });
 }
